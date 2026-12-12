@@ -334,7 +334,7 @@ namespace BeamNGPopulationPatcher
 
         public MAINWINDOW()
         {
-            Text = "BeamNG RLS Marketplace patch";
+            Text = "BeamNG RLS Marketplace fixxx , fucking made by Matheo91100";
             ClientSize = new Size(752, 524);
             MinimumSize = new Size(640, 460);
             StartPosition = FormStartPosition.CenterScreen;
